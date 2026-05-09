@@ -92,7 +92,11 @@ vercel
 # - In which directory is your code? → ./
 # - Override settings? → N
 
+<<<<<<< HEAD
 # Your site will be live at:https://my-portfolio-xyz.vercel.app
+=======
+# Your site will be live at: https://moazzam-hussain.vercel.app
+>>>>>>> 94fdff7 ( Updated)
 ```
 
 ### Option B — Via GitHub (Easiest)
@@ -103,7 +107,11 @@ git init
 git add .
 git commit -m "Initial portfolio commit"
 git branch -M main
+<<<<<<< HEAD
 git remote add origin (https://github.com/yourusername/my-portfolio.git)
+=======
+git remote add origin https://github.com/Moazzamqadi03/my-portfolio.git
+>>>>>>> 94fdff7 ( Updated)
 git push -u origin main
 
 # 2. Go to vercel.com → New Project → Import from GitHub

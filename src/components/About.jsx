@@ -53,7 +53,7 @@ export default function About() {
 
             <div className={styles.highlights}>
               {[
-                '🎓 B.Tech / BS in Computer Science',
+                '🎓 Pursuing B.Tech in Computer Science Engineering',
                 '🌐 Focused on Web Development',
                 '🚀 Open to internships & collaborations',
                 '📚 Currently deepening DSA & system design',
