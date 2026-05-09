@@ -103,7 +103,7 @@ git init
 git add .
 git commit -m "Initial portfolio commit"
 git branch -M main
-git remote add origin [https://github.com/Moazzamqadri03/my-portfolio.git
+git remote add origin https://github.com/Moazzamqadri03/my-portfolio.git
 git push -u origin main
 
 # 2. Go to vercel.com → New Project → Import from GitHub
