@@ -25,6 +25,17 @@ const projects = [
     accentColor: '#7b5ea7',
   },
   {
+    title: 'Weather App',
+    description:
+      'A responsive live weather dashboard that shows current conditions, temperature, humidity, pressure, wind speed, sunrise, and sunset for any city.',
+    tags: ['React', 'OpenWeather API', 'JavaScript', 'Responsive'],
+    github: null,
+    live: 'https://weather-app-j36y.vercel.app',
+    comingSoon: false,
+    gradient: 'linear-gradient(135deg, #4facfe33, #00f2fe33)',
+    accentColor: '#4facfe',
+  },
+  {
     title: 'Web App Project ✦',
     description:
       'An exciting full-stack web application currently in active development. Stay tuned — something great is coming soon.',
